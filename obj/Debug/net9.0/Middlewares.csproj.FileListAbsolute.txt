@@ -1,0 +1,14 @@
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/Middlewares.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/Middlewares.AssemblyInfoInputs.cache
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/Middlewares.AssemblyInfo.cs
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/Middlewares.csproj.CoreCompileInputs.cache
+/Users/nigarxelilova/Desktop/Middlewares/bin/Debug/net9.0/Middlewares
+/Users/nigarxelilova/Desktop/Middlewares/bin/Debug/net9.0/Middlewares.deps.json
+/Users/nigarxelilova/Desktop/Middlewares/bin/Debug/net9.0/Middlewares.runtimeconfig.json
+/Users/nigarxelilova/Desktop/Middlewares/bin/Debug/net9.0/Middlewares.dll
+/Users/nigarxelilova/Desktop/Middlewares/bin/Debug/net9.0/Middlewares.pdb
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/Middlewares.dll
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/refint/Middlewares.dll
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/Middlewares.pdb
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/Middlewares.genruntimeconfig.cache
+/Users/nigarxelilova/Desktop/Middlewares/obj/Debug/net9.0/ref/Middlewares.dll
